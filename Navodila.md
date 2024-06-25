@@ -4,7 +4,6 @@
 
 * ### **Prenos in namestitev:**
 1. Prenesite in namestite platformo RoboFlow.
-2. Namestite CVAT za začetno označevanje podatkov.
 3. Prenesite Python in potrebne knjižnice (npr. TensorFlow, OpenCV).
 
 * ### **Priprava podatkov:**
